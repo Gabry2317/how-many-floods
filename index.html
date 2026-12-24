@@ -22,6 +22,13 @@ input,select{width:100%;background:#090909;color:#fff;border:1px solid #49403e;b
 .note{font-size:.8rem;color:var(--muted);margin:13px 2px 0}.saved{margin-top:24px}.saved-list{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.saved-event{background:#17120d;border:1px solid var(--line);padding:12px;border-radius:11px;display:flex;justify-content:space-between;align-items:center;gap:8px}.saved-event small{display:block;color:var(--muted)}.saved-event button{border:1px solid #4a3b39;background:#211817;color:#eee;border-radius:8px;padding:6px 9px;cursor:pointer}
 footer{text-align:center;color:#807573;font-size:.78rem;margin-top:26px}
 @media(max-width:680px){main{padding:24px 13px 42px}.grid{grid-template-columns:1fr}.presets{grid-template-columns:repeat(2,1fr)}.saved-list{grid-template-columns:1fr}.track{align-items:flex-start}}
+
+body,body .panel,body .loop-row,body .result,body .bar,body button,body .action{transition:background .85s ease,color .85s ease,border-color .85s ease,box-shadow .85s ease}
+body.a7x-theme{background:radial-gradient(ellipse at 50% -12%,#38204f 0,#170f24 44%,#07060a 100%);color:#f3edf8}
+body.a7x-theme .eyebrow,body.a7x-theme h1 span,body.a7x-theme .number,body.a7x-theme .progress-heading strong{color:#c69aff}
+body.a7x-theme .panel{border-color:#563b70;background:linear-gradient(145deg,#241632,#0d0912);box-shadow:0 20px 75px #000b,0 0 32px #8e54c522}
+body.a7x-theme .loop-row{border-color:#60447a;background:#160f20}body.a7x-theme .pill{border-color:#79549b;color:#d4b5ff}body.a7x-theme .result{background:#09070d;border-color:#60447a}body.a7x-theme .bar{background:#281b35;border-color:#60447a}body.a7x-theme .bar div{background:linear-gradient(90deg,#6e3ca0,#d0a2ff)}body.a7x-theme button,body.a7x-theme .action{background:#21162e;border-color:#684a83;color:#f4eaff}body.a7x-theme button.primary,body.a7x-theme .action.primary{background:#a66bdb;border-color:#c69aff;color:#100817}body.a7x-theme input,body.a7x-theme select{background:#0b0810;border-color:#60447a}body.a7x-theme .saved-event{background:#160f20;border-color:#49335d}
+.theme-secret{display:inline-flex;align-items:center;justify-content:center;width:25px;height:25px;margin-left:7px;padding:0;border:1px solid #70451f;border-radius:50%;background:#17100a;color:#ffad66;font-size:12px;opacity:.22;cursor:pointer;vertical-align:middle;transition:opacity .3s,transform .3s}.theme-secret:hover,.theme-secret:focus-visible{opacity:1;transform:rotate(180deg) scale(1.12)}.theme-flash{position:fixed;inset:0;z-index:99;pointer-events:none;background:radial-gradient(circle,#d8b0ff 0,transparent 65%);animation:themeFlash .9s ease-out forwards}@keyframes themeFlash{0%{opacity:0;transform:scale(.15)}35%{opacity:.55}100%{opacity:0;transform:scale(1.8)}}.theme-link{display:none;margin:12px auto 0;color:#d7baff;text-decoration:none;font-weight:750}.a7x-theme .theme-link{display:inline-block}
 </style>
 </head>
 <body><main>
@@ -70,11 +77,12 @@ footer{text-align:center;color:#807573;font-size:.78rem;margin-top:26px}
 </section>
 
 <section class="panel saved"><h2 class="section-title">Your saved events</h2><div class="saved-list" id="eventList"><p class="note">No saved events yet.</p></div></section>
-<footer>Fan-made project, not affiliated with Pantera. “Floods” appears on <em>The Great Southern Trendkill</em> (1996). Event dates are calculated locally and can be edited.</footer>
+<footer>Fan-made project, not affiliated with Pantera. “Floods” appears on <em>The Great Southern Trendkill</em> (1996). Event dates are calculated locally and can be edited.<button class="theme-secret" id="secretTheme" type="button" aria-label="Secret theme switch" title="...">7</button><br><a class="theme-link" href="alpoh.html">Enter the Avenged Sevenfold page →</a></footer>
 </main>
 <script>
 (() => {
 const $=id=>document.getElementById(id), target=$('target'), name=$('eventName'), duration=$('duration');
+$('secretTheme').addEventListener('click',()=>{document.body.classList.toggle('a7x-theme');const flash=document.createElement('div');flash.className='theme-flash';document.body.appendChild(flash);setTimeout(()=>flash.remove(),950);$('secretTheme').title=document.body.classList.contains('a7x-theme')?'Return to the Pantera theme':'Reveal the secret theme'});
 let saved=[];try{saved=JSON.parse(localStorage.getItem('floodsEvents')||'[]')}catch{}
 const pad=n=>String(n).padStart(2,'0');
 const localValue=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}`;
