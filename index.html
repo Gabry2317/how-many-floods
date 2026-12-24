@@ -1,210 +1,112 @@
 <!doctype html>
-<html lang="it">
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#120707">
-  <link rel="icon" type="image/jpeg" href="https://coverartarchive.org/release/ef958d7e-3b5c-4288-bc4f-90d48bf8d4b9/front-500.jpg">
-  <title>How Many Floats — Pantera</title>
-  <style>
-    :root{color-scheme:dark;--bg:#0b0b0b;--panel:#171717;--line:#303030;--muted:#a3a3a3;--accent:#d84a3f;--red:#e34b43}
-    *{box-sizing:border-box}
-    body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -20%,#401414 0,#160909 42%,#080606 100%);color:#f5f5f5;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-    main{width:min(920px,100%);margin:auto;padding:36px 20px 60px}
-    header{text-align:center;margin:10px 0 30px}
-    .eyebrow{color:var(--accent);font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;font-weight:800}
-    h1{font-size:clamp(2.2rem,7vw,4.6rem);line-height:.98;letter-spacing:-.06em;margin:12px 0}
-    h1 span{color:var(--accent)}
-    .subtitle{color:var(--muted);max-width:570px;margin:12px auto}
-    .hero{border:1px solid #3b3b3b;background:linear-gradient(145deg,#281313,#100909);border-radius:22px;padding:clamp(20px,5vw,38px);box-shadow:0 20px 70px #0008}
-    .track{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:22px}
-    .track strong{font-size:1.15rem}.track small{color:var(--muted)}
-    .pill{border:1px solid #4a4a4a;border-radius:99px;padding:5px 11px;color:var(--accent);font-size:.8rem}
-    .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-    label{display:block;color:#d4d4d4;font-size:.88rem;font-weight:650;margin-bottom:7px}
-    input,select{width:100%;background:#090909;color:#fff;border:1px solid #444;border-radius:11px;padding:13px;font:inherit;outline:none}
-    input:focus,select:focus{border-color:var(--accent);box-shadow:0 0 0 3px #d5ff3f22}
-    .field{min-width:0}
-    .presets{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0 22px}
-    button{cursor:pointer;border:1px solid #454545;background:#242424;color:#fff;border-radius:10px;padding:10px 13px;font:inherit;font-weight:650;transition:.15s}
-    button:hover{border-color:var(--accent);color:var(--accent)}
-    button.primary{background:var(--accent);color:#111;border-color:var(--accent);padding:13px 18px}
-    button.primary:hover{background:#e5ff83;color:#111}
-    .actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:18px}
-    .result{margin-top:24px;padding:22px;border-radius:17px;background:#090909;border:1px solid #373737;text-align:center}
-    .result .label{font-size:.8rem;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);font-weight:800}
-    .number{font-size:clamp(3.5rem,13vw,7.3rem);font-weight:900;letter-spacing:-.08em;line-height:1.1;color:var(--accent);font-variant-numeric:tabular-nums;margin:6px 0}
-    .unit{font-size:1.2rem;font-weight:750}
-    .detail{color:#c6c6c6;margin-top:10px}
-    .countdown{color:var(--muted);font-variant-numeric:tabular-nums;margin-top:14px}
-    .bar{height:7px;background:#292929;border-radius:99px;overflow:hidden;margin-top:18px}
-    .bar>div{height:100%;width:0;background:var(--accent);transition:width .2s}
-    .note{font-size:.82rem;color:var(--muted);margin:16px 2px 0}
-    .events{margin-top:28px}
-    .events h2{font-size:1.05rem;margin:0 0 12px}
-    .event-list{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-    .event{background:#151515;border:1px solid var(--line);padding:13px;border-radius:12px;display:flex;justify-content:space-between;gap:10px;align-items:center}
-    .event small{display:block;color:var(--muted)}
-    .event button{padding:7px 10px;font-size:.8rem}
-    footer{text-align:center;color:#777;font-size:.78rem;margin-top:28px}
-    @media(max-width:600px){main{padding:24px 14px 40px}.grid,.event-list{grid-template-columns:1fr}.track{align-items:flex-start}}
-  </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#100707">
+<title>How Many Floats? — Pantera</title>
+<style>
+:root{color-scheme:dark;--bg:#090909;--panel:#151515;--line:#343434;--muted:#a5a5a5;--red:#d94b40;--red2:#8d211d}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -15%,#4a1714 0,#170909 43%,#080707 100%);color:#f5f2f0;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{width:min(980px,100%);margin:auto;padding:35px 20px 60px}header{text-align:center;margin:8px 0 30px}.eyebrow{color:#ef7168;font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;font-weight:850}
+h1{font-size:clamp(2.5rem,8vw,5.3rem);line-height:.9;letter-spacing:-.07em;margin:13px 0}h1 span{color:var(--red)}.subtitle{max-width:620px;margin:15px auto;color:#b9aeab}
+.panel{border:1px solid #44302e;background:linear-gradient(145deg,#241211,#100b0b);border-radius:22px;padding:clamp(18px,4vw,34px);box-shadow:0 20px 75px #0009;margin-bottom:22px}
+.track{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:22px}
+.album{display:flex;align-items:center;gap:14px}.album img{width:84px;height:84px;object-fit:cover;border:1px solid #65302c;box-shadow:0 5px 22px #0009}.album strong{font-size:1.12rem}.album small,.muted{color:var(--muted)}
+.pill{border:1px solid #69413c;border-radius:99px;padding:5px 11px;color:#ed827a;font-size:.76rem;letter-spacing:.08em}
+.player-head{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}.player-head h2,.section-title{font-size:1.08rem;margin:0 0 12px}
+.tabs{display:flex;gap:8px}.tabs button,.event-button,.action{border:1px solid #4a3b39;background:#211817;color:#eee;border-radius:10px;padding:9px 13px;font:inherit;font-weight:700;cursor:pointer}.tabs button.active,.action.primary{background:var(--red);border-color:var(--red);color:#130908}
+.player-frame{margin-top:12px;overflow:hidden;border-radius:13px;background:#050505;border:1px solid #3c302e}.player-frame iframe{display:block;width:100%;border:0}.youtube iframe{aspect-ratio:16/9;height:auto}.spotify iframe{height:152px}
+.player-note{font-size:.8rem;color:var(--muted);margin:10px 0 0}.external{color:#ef8279;text-decoration:none}.external:hover{text-decoration:underline}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}.field{min-width:0}label{display:block;color:#ddd;font-size:.86rem;font-weight:700;margin-bottom:7px}
+input,select{width:100%;background:#090909;color:#fff;border:1px solid #49403e;border-radius:10px;padding:12px;font:inherit;outline:none}input:focus,select:focus{border-color:var(--red);box-shadow:0 0 0 3px #d94b4022}
+.events-label{margin:23px 0 10px;font-weight:750}.presets{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.event-button{font-size:.84rem;text-align:left;min-height:44px}.event-button:hover,.tabs button:hover,.action:hover{border-color:#e66a60;color:#ffaaa3}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.action{padding:11px 16px}.action.primary:hover{background:#f06b60;color:#100707}
+.result{margin-top:22px;padding:22px;border-radius:16px;background:#080808;border:1px solid #403331;text-align:center}.result-label{font-size:.76rem;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);font-weight:850}
+.number{font-size:clamp(3.5rem,13vw,7.2rem);font-weight:950;letter-spacing:-.08em;line-height:1.12;color:#e65a50;font-variant-numeric:tabular-nums;margin:6px 0}.unit{font-size:1.15rem;font-weight:800}.detail{color:#d0c5c2;margin-top:10px}.countdown{color:var(--muted);font-variant-numeric:tabular-nums;margin-top:13px}.bar{height:6px;background:#292323;border-radius:99px;overflow:hidden;margin-top:18px}.bar div{height:100%;width:0;background:var(--red)}
+.note{font-size:.8rem;color:var(--muted);margin:13px 2px 0}.saved{margin-top:24px}.saved-list{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.saved-event{background:#141111;border:1px solid var(--line);padding:12px;border-radius:11px;display:flex;justify-content:space-between;align-items:center;gap:8px}.saved-event small{display:block;color:var(--muted)}.saved-event button{border:1px solid #4a3b39;background:#211817;color:#eee;border-radius:8px;padding:6px 9px;cursor:pointer}
+footer{text-align:center;color:#807573;font-size:.78rem;margin-top:26px}
+@media(max-width:680px){main{padding:24px 13px 42px}.grid{grid-template-columns:1fr}.presets{grid-template-columns:repeat(2,1fr)}.saved-list{grid-template-columns:1fr}.track{align-items:flex-start}}
+</style>
 </head>
-<body>
-<main>
-  <header>
-    <div class="eyebrow">A Pantera countdown</div>
-    <h1>HOW MANY<br><span>FLOATS?</span></h1>
-    <p class="subtitle">Un conto alla rovescia a tempo di <em>Floods</em>. Quanti ascolti ti separano dal prossimo grande momento?</p>
-  </header>
+<body><main>
+<header><div class="eyebrow">A Pantera listening countdown</div><h1>HOW MANY<br><span>FLOATS?</span></h1><p class="subtitle">One song. Every milestone. Find out how many times you can listen to <em>Floods</em> before the next big moment.</p></header>
 
-  <section class="hero">
-    <div class="track">
-      <div style="display:flex;align-items:center;gap:14px">
-        <img src="https://coverartarchive.org/release/ef958d7e-3b5c-4288-bc4f-90d48bf8d4b9/front-500.jpg" alt="Copertina di The Great Southern Trendkill dei Pantera" style="width:82px;height:82px;object-fit:cover;border:1px solid #6b2925;box-shadow:0 5px 22px #0009">
-        <div><strong>Pantera — Floods</strong><br><small>Da <em>The Great Southern Trendkill</em> · 1996<br>Durata preimpostata: 6:56</small></div>
-      </div>
-      <span class="pill">SIDE B · TRACK 3</span>
-    </div>
+<section class="panel">
+<div class="track"><div class="album"><img src="https://coverartarchive.org/release/ef958d7e-3b5c-4288-bc4f-90d48bf8d4b9/front-500.jpg" alt="The Great Southern Trendkill album cover"><div><strong>Pantera — Floods</strong><br><small>From <em>The Great Southern Trendkill</em> · 1996<br>Default track length: 7:01</small></div></div><span class="pill">TRACK 9 · SIDE B</span></div>
 
-    <div class="grid">
-      <div class="field">
-        <label for="eventName">Cosa stai aspettando?</label>
-        <input id="eventName" maxlength="70" value="Natale" placeholder="Es. Fine della scuola">
-      </div>
-      <div class="field">
-        <label for="target">Data e ora dell'evento</label>
-        <input id="target" type="datetime-local">
-      </div>
-      <div class="field">
-        <label for="duration">Durata di Floods (minuti:secondi)</label>
-        <input id="duration" value="6:56" inputmode="numeric" placeholder="6:56">
-      </div>
-      <div class="field">
-        <label for="start">Calcola a partire da</label>
-        <select id="start">
-          <option value="now">Adesso</option>
-          <option value="next">Dall'inizio del prossimo ascolto</option>
-        </select>
-      </div>
-    </div>
+<div class="player-head"><h2>Listen to Floods</h2><div class="tabs"><button id="ytTab" class="active" type="button">YouTube</button><button id="spTab" type="button">Spotify</button></div></div>
+<div class="player-frame youtube" id="youtubePanel"><iframe title="Pantera - Floods official audio on YouTube" src="https://www.youtube-nocookie.com/embed/R5pr9lDaEyw?playlist=R5pr9lDaEyw&loop=1&rel=0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="player-frame spotify" id="spotifyPanel" hidden><iframe title="Pantera - Floods on Spotify" src="https://open.spotify.com/embed/track/1L2ZkXbRX00ZiaUDuMMgf7?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe></div>
+<p class="player-note" id="playerNote">YouTube player. Press play to start; looping is enabled for this track. If the embed is unavailable, <a class="external" href="https://www.youtube.com/watch?v=R5pr9lDaEyw" target="_blank" rel="noopener">open it on YouTube</a>.</p>
 
-    <div class="presets" aria-label="Eventi rapidi">
-      <button type="button" data-preset="christmas">Natale</button>
-      <button type="button" data-preset="newyear">Capodanno</button>
-      <button type="button" data-preset="school">Fine della scuola</button>
-      <button type="button" data-preset="summer">Inizio estate</button>
-    </div>
-    <div class="actions">
-      <button class="primary" id="calculate">Calcola gli ascolti</button>
-      <button id="save">Salva questo evento</button>
-    </div>
+<div class="grid">
+<div class="field"><label for="eventName">Event name</label><input id="eventName" maxlength="70" value="Christmas" placeholder="Your next big moment"></div>
+<div class="field"><label for="target">Event date and time</label><input id="target" type="datetime-local"></div>
+<div class="field"><label for="duration">Song length (minutes:seconds)</label><input id="duration" value="7:01" inputmode="numeric" placeholder="7:01"></div>
+<div class="field"><label for="start">Count from</label><select id="start"><option value="now">Right now</option><option value="next">The start of the next listen</option></select></div>
+</div>
 
-    <div class="result" aria-live="polite">
-      <div class="label">HOW MANY FLOATS UNTIL YOUR EVENT?</div>
-      <div class="number" id="plays">—</div>
-      <div class="unit">volte intere</div>
-      <div class="detail" id="detail">Scegli una data per iniziare.</div>
-      <div class="countdown" id="countdown"></div>
-      <div class="bar"><div id="progress"></div></div>
-    </div>
-    <p class="note">Il calcolo considera ascolti consecutivi e completi: non conta una riproduzione che finirebbe dopo l'orario dell'evento. Il risultato si aggiorna automaticamente ogni secondo.</p>
-  </section>
+<div class="events-label">Popular dates & celebrations</div>
+<div class="presets" id="presets">
+<button class="event-button" data-event="newyear">🎆 New Year's Day</button>
+<button class="event-button" data-event="nye">New Year's Eve</button>
+<button class="event-button" data-event="valentine">Valentine's Day</button>
+<button class="event-button" data-event="stpatrick">St. Patrick's Day</button>
+<button class="event-button" data-event="aprilfools">April Fools' Day</button>
+<button class="event-button" data-event="earth">Earth Day</button>
+<button class="event-button" data-event="easter">Easter Sunday</button>
+<button class="event-button" data-event="eastermonday">Easter Monday</button>
+<button class="event-button" data-event="mothers">Mother's Day (US)</button>
+<button class="event-button" data-event="fathers">Father's Day (US)</button>
+<button class="event-button" data-event="summer">Summer Solstice</button>
+<button class="event-button" data-event="july4">Independence Day (US)</button>
+<button class="event-button" data-event="halloween">Halloween</button>
+<button class="event-button" data-event="thanksgiving">Thanksgiving (US)</button>
+<button class="event-button" data-event="blackfriday">Black Friday (US)</button>
+<button class="event-button" data-event="xmas">Christmas Eve</button>
+<button class="event-button" data-event="christmas">Christmas Day</button>
+<button class="event-button" data-event="school">School's out</button>
+</div>
+<div class="actions"><button class="action primary" id="calculate">Calculate my listens</button><button class="action" id="save">Save this event</button></div>
+<div class="result" aria-live="polite"><div class="result-label">HOW MANY FLOATS UNTIL YOUR EVENT?</div><div class="number" id="plays">—</div><div class="unit">full plays</div><div class="detail" id="detail">Choose an event to get started.</div><div class="countdown" id="countdown"></div><div class="bar"><div id="progress"></div></div></div>
+<p class="note">The counter only includes complete, uninterrupted plays that can finish before your event. The countdown refreshes every second. Playback is provided by the official YouTube and Spotify embeds; autoplay may be blocked by your browser.</p>
+</section>
 
-  <section class="events">
-    <h2>I tuoi eventi salvati</h2>
-    <div class="event-list" id="eventList"><p class="note">Non hai ancora salvato eventi.</p></div>
-  </section>
-  <footer>Una pagina fan-made, non affiliata ai Pantera. Ispirata a <em>The Great Southern Trendkill</em> (1996): “Floods” è la traccia 8 dell’album. Le date degli eventi sono modificabili.</footer>
+<section class="panel saved"><h2 class="section-title">Your saved events</h2><div class="saved-list" id="eventList"><p class="note">No saved events yet.</p></div></section>
+<footer>Fan-made project, not affiliated with Pantera. “Floods” appears on <em>The Great Southern Trendkill</em> (1996). Event dates are calculated locally and can be edited.</footer>
 </main>
 <script>
 (() => {
-  const $ = id => document.getElementById(id);
-  const target = $('target'), name = $('eventName'), duration = $('duration');
-  let saved = [];
-  try { saved = JSON.parse(localStorage.getItem('floodsEvents') || '[]'); } catch {}
-  const pad = n => String(n).padStart(2,'0');
-  const toLocalInput = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}`;
-  const nextAt = (month, day, hour=0) => {
-    const now = new Date();
-    let d = new Date(now.getFullYear(), month-1, day, hour, 0, 0, 0);
-    if (d <= now) d = new Date(now.getFullYear()+1, month-1, day, hour, 0, 0, 0);
-    return d;
-  };
-  function parseDuration() {
-    const m = duration.value.trim().match(/^(\d{1,3}):([0-5]?\d)$/);
-    if (!m) return null;
-    const seconds = Number(m[1])*60 + Number(m[2]);
-    return seconds > 0 ? seconds*1000 : null;
-  }
-  function niceTime(ms) {
-    let s = Math.max(0, Math.floor(ms/1000));
-    const days=Math.floor(s/86400); s%=86400;
-    const hours=Math.floor(s/3600); s%=3600;
-    const mins=Math.floor(s/60); s%=60;
-    return `${days}g ${hours}h ${mins}m ${s}s`;
-  }
-  function calculate() {
-    const end = new Date(target.value);
-    const length = parseDuration();
-    if (!target.value || Number.isNaN(end.getTime())) {
-      $('plays').textContent='—'; $('detail').textContent='Inserisci una data e un orario validi.'; return;
-    }
-    if (!length) {
-      $('plays').textContent='—'; $('detail').textContent='Durata non valida: usa il formato minuti:secondi, per esempio 6:56.'; return;
-    }
-    const now = new Date();
-    const start = $('start').value === 'next' ? Math.ceil(now.getTime()/1000)*1000 : now.getTime();
-    const remaining = end.getTime()-start;
-    if (remaining <= 0) {
-      $('plays').textContent='0'; $('detail').textContent='Questo momento è già arrivato.'; $('countdown').textContent=''; $('progress').style.width='100%'; return;
-    }
-    const plays = Math.floor(remaining/length);
-    const leftover = remaining - plays*length;
-    $('plays').textContent=plays.toLocaleString('it-IT');
-    $('detail').textContent=`${plays} ascolti completi · avanzerebbero ${niceTime(leftover)} prima dell'evento.`;
-    $('countdown').textContent=`Mancano ${niceTime(remaining)} a “${name.value || 'il tuo evento'}”.`;
-    $('progress').style.width=`${Math.min(100,(leftover/length)*100)}%`;
-  }
-  function renderSaved() {
-    const list=$('eventList'); list.innerHTML='';
-    if (!saved.length) { list.innerHTML='<p class="note">Non hai ancora salvato eventi.</p>'; return; }
-    saved.forEach((e,i)=>{
-      const item=document.createElement('div'); item.className='event';
-      const info=document.createElement('div');
-      const strong=document.createElement('strong'); strong.textContent=e.name;
-      const small=document.createElement('small'); small.textContent=new Date(e.date).toLocaleString('it-IT');
-      info.append(strong,small);
-      const controls=document.createElement('div');
-      const load=document.createElement('button'); load.textContent='Apri'; load.onclick=()=>{name.value=e.name;target.value=e.date;calculate();};
-      const del=document.createElement('button'); del.textContent='×'; del.setAttribute('aria-label','Elimina '+e.name); del.onclick=()=>{saved.splice(i,1);persist();};
-      controls.append(load,del); item.append(info,controls); list.append(item);
-    });
-  }
-  function persist(){localStorage.setItem('floodsEvents',JSON.stringify(saved));renderSaved();}
-  $('calculate').addEventListener('click',calculate);
-  $('save').addEventListener('click',()=>{
-    if(!target.value || Number.isNaN(new Date(target.value).getTime())) { $('detail').textContent='Prima scegli una data valida.'; return; }
-    saved.push({name:name.value.trim()||'Evento',date:target.value});
-    persist();
-  });
-  document.querySelectorAll('[data-preset]').forEach(btn=>btn.addEventListener('click',()=>{
-    const now=new Date(); let d;
-    switch(btn.dataset.preset){
-      case 'christmas': d=nextAt(12,25); name.value='Natale'; break;
-      case 'newyear': d=nextAt(1,1); name.value='Capodanno'; break;
-      case 'school':
-        d=new Date(now.getFullYear(),5,8,0,0,0);
-        if(d<=now)d=new Date(now.getFullYear()+1,5,8,0,0,0);
-        name.value='Fine della scuola'; break;
-      case 'summer': d=nextAt(6,21); name.value='Inizio estate'; break;
-    }
-    target.value=toLocalInput(d); calculate();
-  }));
-  [target,name,duration,$('start')].forEach(el=>el.addEventListener('input',calculate));
-  if(!target.value) target.value=toLocalInput(nextAt(12,25));
-  renderSaved(); calculate(); setInterval(calculate,1000);
+const $=id=>document.getElementById(id), target=$('target'), name=$('eventName'), duration=$('duration');
+let saved=[];try{saved=JSON.parse(localStorage.getItem('floodsEvents')||'[]')}catch{}
+const pad=n=>String(n).padStart(2,'0');
+const localValue=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}`;
+const nextDate=(month,day,hour=0)=>{const now=new Date();let d=new Date(now.getFullYear(),month-1,day,hour);if(d<=now)d=new Date(now.getFullYear()+1,month-1,day,hour);return d};
+const nthWeekday=(year,month,weekday,nth)=>{const first=new Date(year,month-1,1);return new Date(year,month-1,1+((weekday-first.getDay()+7)%7)+(nth-1)*7)};
+const easterDate=year=>{const a=year%19,b=Math.floor(year/100),c=year%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),month=Math.floor((h+l-7*m+114)/31),day=((h+l-7*m+114)%31)+1;return new Date(year,month-1,day)};
+function dateFor(key){const now=new Date(),y=now.getFullYear();let d;
+const fixed={newyear:[1,1],nye:[12,31],valentine:[2,14],stpatrick:[3,17],aprilfools:[4,1],earth:[4,22],summer:[6,21],july4:[7,4],halloween:[10,31],xmas:[12,24],christmas:[12,25]};
+if(fixed[key])d=nextDate(...fixed[key]);
+else if(key==='easter'||key==='eastermonday'){d=easterDate(y);if(key==='eastermonday')d.setDate(d.getDate()+1);if(d<=now){d=easterDate(y+1);if(key==='eastermonday')d.setDate(d.getDate()+1)}}
+else if(key==='mothers'){d=nthWeekday(y,5,0,2);if(d<=now)d=nthWeekday(y+1,5,0,2)}
+else if(key==='fathers'){d=nthWeekday(y,6,0,3);if(d<=now)d=nthWeekday(y+1,6,0,3)}
+else if(key==='thanksgiving'){d=nthWeekday(y,11,4,4);if(d<=now)d=nthWeekday(y+1,11,4,4)}
+else if(key==='blackfriday'){d=nthWeekday(y,11,4,4);d.setDate(d.getDate()+1);if(d<=now){d=nthWeekday(y+1,11,4,4);d.setDate(d.getDate()+1)}}
+else if(key==='school'){d=nextDate(6,8);return {date:d,label:"School's out"}}
+return {date:d,label:({newyear:"New Year's Day",nye:"New Year's Eve",valentine:"Valentine's Day",stpatrick:"St. Patrick's Day",aprilfools:"April Fools' Day",earth:"Earth Day",easter:"Easter Sunday",eastermonday:"Easter Monday",mothers:"Mother's Day (US)",fathers:"Father's Day (US)",summer:"Summer Solstice",july4:"Independence Day (US)",halloween:"Halloween",thanksgiving:"Thanksgiving (US)",blackfriday:"Black Friday (US)",xmas:"Christmas Eve",christmas:"Christmas Day"})[key]||"Event"}}
+function durationMs(){const m=duration.value.trim().match(/^(\d{1,3}):([0-5]?\d)$/);return m?(Number(m[1])*60+Number(m[2]))*1000:null}
+function pretty(ms){let s=Math.max(0,Math.floor(ms/1000)),days=Math.floor(s/86400);s%=86400;const h=Math.floor(s/3600);s%=3600;const m=Math.floor(s/60);s%=60;return `${days}d ${h}h ${m}m ${s}s`}
+function calculate(){const end=new Date(target.value),len=durationMs();if(!target.value||!Number.isFinite(end.getTime())){$('plays').textContent='—';$('detail').textContent='Please choose a valid date and time.';return}if(!len){$('plays').textContent='—';$('detail').textContent='Invalid song length. Use minutes:seconds, for example 7:01.';return}
+const now=Date.now(),start=$('start').value==='next'?Math.ceil(now/1000)*1000:now,remaining=end.getTime()-start;
+if(remaining<=0){$('plays').textContent='0';$('detail').textContent='This moment has already arrived.';$('countdown').textContent='';$('progress').style.width='100%';return}
+const plays=Math.floor(remaining/len),left=remaining-plays*len;
+$('plays').textContent=plays.toLocaleString('en-US');$('detail').textContent=`${plays.toLocaleString('en-US')} complete plays · ${pretty(left)} left over.`;$('countdown').textContent=`${pretty(remaining)} until ${name.value||'your event'}.`;$('progress').style.width=`${Math.min(100,left/len*100)}%`;}
+function render(){const list=$('eventList');list.innerHTML='';if(!saved.length){list.innerHTML='<p class="note">No saved events yet.</p>';return}saved.forEach((e,i)=>{const item=document.createElement('div');item.className='saved-event';const info=document.createElement('div'),strong=document.createElement('strong'),small=document.createElement('small');strong.textContent=e.name;small.textContent=new Date(e.date).toLocaleString('en-US');info.append(strong,small);const controls=document.createElement('div'),open=document.createElement('button'),del=document.createElement('button');open.textContent='Load';open.onclick=()=>{name.value=e.name;target.value=e.date;calculate()};del.textContent='×';del.setAttribute('aria-label','Delete '+e.name);del.onclick=()=>{saved.splice(i,1);persist()};controls.append(open,del);item.append(info,controls);list.append(item)})}
+function persist(){localStorage.setItem('floodsEvents',JSON.stringify(saved));render()}
+$('calculate').onclick=calculate;$('save').onclick=()=>{if(!target.value||!Number.isFinite(new Date(target.value).getTime())){$('detail').textContent='Choose a valid event date first.';return}saved.push({name:name.value.trim()||'Event',date:target.value});persist()};
+document.querySelectorAll('[data-event]').forEach(btn=>btn.addEventListener('click',()=>{const result=dateFor(btn.dataset.event);name.value=result.label;target.value=localValue(result.date);calculate()}));
+[target,name,duration,$('start')].forEach(el=>el.addEventListener('input',calculate));
+function player(which){const yt=which==='youtube';$('youtubePanel').hidden=!yt;$('spotifyPanel').hidden=yt;$('ytTab').classList.toggle('active',yt);$('spTab').classList.toggle('active',!yt);$('playerNote').innerHTML=yt?'YouTube player. Press play to start; looping is enabled for this track. If the embed is unavailable, <a class="external" href="https://www.youtube.com/watch?v=R5pr9lDaEyw" target="_blank" rel="noopener">open it on YouTube</a>.':'Spotify player. Press play to listen; availability and playback controls depend on your Spotify account. <a class="external" href="https://open.spotify.com/track/1L2ZkXbRX00ZiaUDuMMgf7" target="_blank" rel="noopener">Open in Spotify</a>.'}
+$('ytTab').onclick=()=>player('youtube');$('spTab').onclick=()=>player('spotify');
+target.value=localValue(nextDate(12,25));render();calculate();setInterval(calculate,1000);
 })();
-</script>
-</body>
-</html>
+</script></body></html>
