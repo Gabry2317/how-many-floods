@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#120707">
+  <link rel="icon" type="image/jpeg" href="https://coverartarchive.org/release/ef958d7e-3b5c-4288-bc4f-90d48bf8d4b9/front-500.jpg">
+  <title>How Many Floats — Pantera</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b0b0b;--panel:#171717;--line:#303030;--muted:#a3a3a3;--accent:#d84a3f;--red:#e34b43}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -20%,#401414 0,#160909 42%,#080606 100%);color:#f5f5f5;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+    main{width:min(920px,100%);margin:auto;padding:36px 20px 60px}
+    header{text-align:center;margin:10px 0 30px}
+    .eyebrow{color:var(--accent);font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;font-weight:800}
+    h1{font-size:clamp(2.2rem,7vw,4.6rem);line-height:.98;letter-spacing:-.06em;margin:12px 0}
+    h1 span{color:var(--accent)}
+    .subtitle{color:var(--muted);max-width:570px;margin:12px auto}
+    .hero{border:1px solid #3b3b3b;background:linear-gradient(145deg,#281313,#100909);border-radius:22px;padding:clamp(20px,5vw,38px);box-shadow:0 20px 70px #0008}
+    .track{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:22px}
+    .track strong{font-size:1.15rem}.track small{color:var(--muted)}
+    .pill{border:1px solid #4a4a4a;border-radius:99px;padding:5px 11px;color:var(--accent);font-size:.8rem}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    label{display:block;color:#d4d4d4;font-size:.88rem;font-weight:650;margin-bottom:7px}
+    input,select{width:100%;background:#090909;color:#fff;border:1px solid #444;border-radius:11px;padding:13px;font:inherit;outline:none}
+    input:focus,select:focus{border-color:var(--accent);box-shadow:0 0 0 3px #d5ff3f22}
+    .field{min-width:0}
+    .presets{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0 22px}
+    button{cursor:pointer;border:1px solid #454545;background:#242424;color:#fff;border-radius:10px;padding:10px 13px;font:inherit;font-weight:650;transition:.15s}
+    button:hover{border-color:var(--accent);color:var(--accent)}
+    button.primary{background:var(--accent);color:#111;border-color:var(--accent);padding:13px 18px}
+    button.primary:hover{background:#e5ff83;color:#111}
+    .actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:18px}
+    .result{margin-top:24px;padding:22px;border-radius:17px;background:#090909;border:1px solid #373737;text-align:center}
+    .result .label{font-size:.8rem;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);font-weight:800}
+    .number{font-size:clamp(3.5rem,13vw,7.3rem);font-weight:900;letter-spacing:-.08em;line-height:1.1;color:var(--accent);font-variant-numeric:tabular-nums;margin:6px 0}
+    .unit{font-size:1.2rem;font-weight:750}
+    .detail{color:#c6c6c6;margin-top:10px}
+    .countdown{color:var(--muted);font-variant-numeric:tabular-nums;margin-top:14px}
+    .bar{height:7px;background:#292929;border-radius:99px;overflow:hidden;margin-top:18px}
+    .bar>div{height:100%;width:0;background:var(--accent);transition:width .2s}
+    .note{font-size:.82rem;color:var(--muted);margin:16px 2px 0}
+    .events{margin-top:28px}
+    .events h2{font-size:1.05rem;margin:0 0 12px}
+    .event-list{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+    .event{background:#151515;border:1px solid var(--line);padding:13px;border-radius:12px;display:flex;justify-content:space-between;gap:10px;align-items:center}
+    .event small{display:block;color:var(--muted)}
+    .event button{padding:7px 10px;font-size:.8rem}
+    footer{text-align:center;color:#777;font-size:.78rem;margin-top:28px}
+    @media(max-width:600px){main{padding:24px 14px 40px}.grid,.event-list{grid-template-columns:1fr}.track{align-items:flex-start}}
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="eyebrow">A Pantera countdown</div>
+    <h1>HOW MANY<br><span>FLOATS?</span></h1>
+    <p class="subtitle">Un conto alla rovescia a tempo di <em>Floods</em>. Quanti ascolti ti separano dal prossimo grande momento?</p>
+  </header>
+
+  <section class="hero">
+    <div class="track">
+      <div style="display:flex;align-items:center;gap:14px">
+        <img src="https://coverartarchive.org/release/ef958d7e-3b5c-4288-bc4f-90d48bf8d4b9/front-500.jpg" alt="Copertina di The Great Southern Trendkill dei Pantera" style="width:82px;height:82px;object-fit:cover;border:1px solid #6b2925;box-shadow:0 5px 22px #0009">
+        <div><strong>Pantera — Floods</strong><br><small>Da <em>The Great Southern Trendkill</em> · 1996<br>Durata preimpostata: 6:56</small></div>
+      </div>
+      <span class="pill">SIDE B · TRACK 3</span>
+    </div>
+
+    <div class="grid">
+      <div class="field">
+        <label for="eventName">Cosa stai aspettando?</label>
+        <input id="eventName" maxlength="70" value="Natale" placeholder="Es. Fine della scuola">
+      </div>
+      <div class="field">
+        <label for="target">Data e ora dell'evento</label>
+        <input id="target" type="datetime-local">
+      </div>
+      <div class="field">
+        <label for="duration">Durata di Floods (minuti:secondi)</label>
+        <input id="duration" value="6:56" inputmode="numeric" placeholder="6:56">
+      </div>
+      <div class="field">
+        <label for="start">Calcola a partire da</label>
+        <select id="start">
+          <option value="now">Adesso</option>
+          <option value="next">Dall'inizio del prossimo ascolto</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="presets" aria-label="Eventi rapidi">
+      <button type="button" data-preset="christmas">Natale</button>
+      <button type="button" data-preset="newyear">Capodanno</button>
+      <button type="button" data-preset="school">Fine della scuola</button>
+      <button type="button" data-preset="summer">Inizio estate</button>
+    </div>
+    <div class="actions">
+      <button class="primary" id="calculate">Calcola gli ascolti</button>
+      <button id="save">Salva questo evento</button>
+    </div>
+
+    <div class="result" aria-live="polite">
+      <div class="label">HOW MANY FLOATS UNTIL YOUR EVENT?</div>
+      <div class="number" id="plays">—</div>
+      <div class="unit">volte intere</div>
+      <div class="detail" id="detail">Scegli una data per iniziare.</div>
+      <div class="countdown" id="countdown"></div>
+      <div class="bar"><div id="progress"></div></div>
+    </div>
+    <p class="note">Il calcolo considera ascolti consecutivi e completi: non conta una riproduzione che finirebbe dopo l'orario dell'evento. Il risultato si aggiorna automaticamente ogni secondo.</p>
+  </section>
+
+  <section class="events">
+    <h2>I tuoi eventi salvati</h2>
+    <div class="event-list" id="eventList"><p class="note">Non hai ancora salvato eventi.</p></div>
+  </section>
+  <footer>Una pagina fan-made, non affiliata ai Pantera. Ispirata a <em>The Great Southern Trendkill</em> (1996): “Floods” è la traccia 8 dell’album. Le date degli eventi sono modificabili.</footer>
+</main>
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const target = $('target'), name = $('eventName'), duration = $('duration');
+  let saved = [];
+  try { saved = JSON.parse(localStorage.getItem('floodsEvents') || '[]'); } catch {}
+  const pad = n => String(n).padStart(2,'0');
+  const toLocalInput = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}`;
+  const nextAt = (month, day, hour=0) => {
+    const now = new Date();
+    let d = new Date(now.getFullYear(), month-1, day, hour, 0, 0, 0);
+    if (d <= now) d = new Date(now.getFullYear()+1, month-1, day, hour, 0, 0, 0);
+    return d;
+  };
+  function parseDuration() {
+    const m = duration.value.trim().match(/^(\d{1,3}):([0-5]?\d)$/);
+    if (!m) return null;
+    const seconds = Number(m[1])*60 + Number(m[2]);
+    return seconds > 0 ? seconds*1000 : null;
+  }
+  function niceTime(ms) {
+    let s = Math.max(0, Math.floor(ms/1000));
+    const days=Math.floor(s/86400); s%=86400;
+    const hours=Math.floor(s/3600); s%=3600;
+    const mins=Math.floor(s/60); s%=60;
+    return `${days}g ${hours}h ${mins}m ${s}s`;
+  }
+  function calculate() {
+    const end = new Date(target.value);
+    const length = parseDuration();
+    if (!target.value || Number.isNaN(end.getTime())) {
+      $('plays').textContent='—'; $('detail').textContent='Inserisci una data e un orario validi.'; return;
+    }
+    if (!length) {
+      $('plays').textContent='—'; $('detail').textContent='Durata non valida: usa il formato minuti:secondi, per esempio 6:56.'; return;
+    }
+    const now = new Date();
+    const start = $('start').value === 'next' ? Math.ceil(now.getTime()/1000)*1000 : now.getTime();
+    const remaining = end.getTime()-start;
+    if (remaining <= 0) {
+      $('plays').textContent='0'; $('detail').textContent='Questo momento è già arrivato.'; $('countdown').textContent=''; $('progress').style.width='100%'; return;
+    }
+    const plays = Math.floor(remaining/length);
+    const leftover = remaining - plays*length;
+    $('plays').textContent=plays.toLocaleString('it-IT');
+    $('detail').textContent=`${plays} ascolti completi · avanzerebbero ${niceTime(leftover)} prima dell'evento.`;
+    $('countdown').textContent=`Mancano ${niceTime(remaining)} a “${name.value || 'il tuo evento'}”.`;
+    $('progress').style.width=`${Math.min(100,(leftover/length)*100)}%`;
+  }
+  function renderSaved() {
+    const list=$('eventList'); list.innerHTML='';
+    if (!saved.length) { list.innerHTML='<p class="note">Non hai ancora salvato eventi.</p>'; return; }
+    saved.forEach((e,i)=>{
+      const item=document.createElement('div'); item.className='event';
+      const info=document.createElement('div');
+      const strong=document.createElement('strong'); strong.textContent=e.name;
+      const small=document.createElement('small'); small.textContent=new Date(e.date).toLocaleString('it-IT');
+      info.append(strong,small);
+      const controls=document.createElement('div');
+      const load=document.createElement('button'); load.textContent='Apri'; load.onclick=()=>{name.value=e.name;target.value=e.date;calculate();};
+      const del=document.createElement('button'); del.textContent='×'; del.setAttribute('aria-label','Elimina '+e.name); del.onclick=()=>{saved.splice(i,1);persist();};
+      controls.append(load,del); item.append(info,controls); list.append(item);
+    });
+  }
+  function persist(){localStorage.setItem('floodsEvents',JSON.stringify(saved));renderSaved();}
+  $('calculate').addEventListener('click',calculate);
+  $('save').addEventListener('click',()=>{
+    if(!target.value || Number.isNaN(new Date(target.value).getTime())) { $('detail').textContent='Prima scegli una data valida.'; return; }
+    saved.push({name:name.value.trim()||'Evento',date:target.value});
+    persist();
+  });
+  document.querySelectorAll('[data-preset]').forEach(btn=>btn.addEventListener('click',()=>{
+    const now=new Date(); let d;
+    switch(btn.dataset.preset){
+      case 'christmas': d=nextAt(12,25); name.value='Natale'; break;
+      case 'newyear': d=nextAt(1,1); name.value='Capodanno'; break;
+      case 'school':
+        d=new Date(now.getFullYear(),5,8,0,0,0);
+        if(d<=now)d=new Date(now.getFullYear()+1,5,8,0,0,0);
+        name.value='Fine della scuola'; break;
+      case 'summer': d=nextAt(6,21); name.value='Inizio estate'; break;
+    }
+    target.value=toLocalInput(d); calculate();
+  }));
+  [target,name,duration,$('start')].forEach(el=>el.addEventListener('input',calculate));
+  if(!target.value) target.value=toLocalInput(nextAt(12,25));
+  renderSaved(); calculate(); setInterval(calculate,1000);
+})();
+</script>
+</body>
+</html>
