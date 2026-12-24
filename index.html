@@ -1,28 +1,25 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#100707">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#d96b24">
 <title>How Many Floats? — Pantera</title>
 <style>
-:root{color-scheme:dark;--bg:#090909;--panel:#151515;--line:#343434;--muted:#a5a5a5;--red:#d94b40;--red2:#8d211d}
-*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -15%,#4a1714 0,#170909 43%,#080707 100%);color:#f5f2f0;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-main{width:min(980px,100%);margin:auto;padding:35px 20px 60px}header{text-align:center;margin:8px 0 30px}.eyebrow{color:#ef7168;font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;font-weight:850}
+:root{color-scheme:dark;--bg:#090909;--panel:#151515;--line:#343434;--muted:#a5a5a5;--red:#f08a32;--red2:#a94c16}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -15%,#593018 0,#21130b 43%,#080707 100%);color:#f5f2f0;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{width:min(980px,100%);margin:auto;padding:35px 20px 60px}header{text-align:center;margin:8px 0 30px}.eyebrow{color:#ffad66;font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;font-weight:850}
 h1{font-size:clamp(2.5rem,8vw,5.3rem);line-height:.9;letter-spacing:-.07em;margin:13px 0}h1 span{color:var(--red)}.subtitle{max-width:620px;margin:15px auto;color:#b9aeab}
-.panel{border:1px solid #44302e;background:linear-gradient(145deg,#241211,#100b0b);border-radius:22px;padding:clamp(18px,4vw,34px);box-shadow:0 20px 75px #0009;margin-bottom:22px}
+.panel{border:1px solid #4b3525;background:linear-gradient(145deg,#2c1b10,#100c08);border-radius:22px;padding:clamp(18px,4vw,34px);box-shadow:0 20px 75px #0009;margin-bottom:22px}
 .track{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:22px}
-.album{display:flex;align-items:center;gap:14px}.album img{width:84px;height:84px;object-fit:cover;border:1px solid #65302c;box-shadow:0 5px 22px #0009}.album strong{font-size:1.12rem}.album small,.muted{color:var(--muted)}
-.pill{border:1px solid #69413c;border-radius:99px;padding:5px 11px;color:#ed827a;font-size:.76rem;letter-spacing:.08em}
-.player-head{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}.player-head h2,.section-title{font-size:1.08rem;margin:0 0 12px}
-.tabs{display:flex;gap:8px}.tabs button,.event-button,.action{border:1px solid #4a3b39;background:#211817;color:#eee;border-radius:10px;padding:9px 13px;font:inherit;font-weight:700;cursor:pointer}.tabs button.active,.action.primary{background:var(--red);border-color:var(--red);color:#130908}
-.player-frame{margin-top:12px;overflow:hidden;border-radius:13px;background:#050505;border:1px solid #3c302e}.player-frame iframe{display:block;width:100%;border:0}.youtube iframe{aspect-ratio:16/9;height:auto}.spotify iframe{height:152px}
-.player-note{font-size:.8rem;color:var(--muted);margin:10px 0 0}.external{color:#ef8279;text-decoration:none}.external:hover{text-decoration:underline}
+.album{display:flex;align-items:center;gap:14px}.album img{width:84px;height:84px;object-fit:cover;border:1px solid #89501f;box-shadow:0 5px 22px #0009}.album strong{font-size:1.12rem}.album small,.muted{color:var(--muted)}
+.pill{border:1px solid #70451f;border-radius:99px;padding:5px 11px;color:#ffb36b;font-size:.76rem;letter-spacing:.08em}
+.loop-row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:0 0 18px;padding:13px 15px;border:1px solid #5b3b20;border-radius:13px;background:#17100a}.loop-copy strong{display:block}.loop-copy small{color:var(--muted)}.loop-actions{display:flex;gap:8px;flex-wrap:wrap}.event-button,.action{border:1px solid #57402c;background:#21170f;color:#eee;border-radius:10px;padding:9px 13px;font:inherit;font-weight:700;cursor:pointer}.action.primary{background:var(--red);border-color:var(--red);color:#180d05}.loop-status{font-size:.8rem;color:#ffb36b;margin-top:7px}.external{color:#ffad66;text-decoration:none}.external:hover{text-decoration:underline}.hidden-player{position:fixed;left:-10000px;top:-10000px;width:300px;height:169px;opacity:.001;pointer-events:none;border:0}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}.field{min-width:0}label{display:block;color:#ddd;font-size:.86rem;font-weight:700;margin-bottom:7px}
 input,select{width:100%;background:#090909;color:#fff;border:1px solid #49403e;border-radius:10px;padding:12px;font:inherit;outline:none}input:focus,select:focus{border-color:var(--red);box-shadow:0 0 0 3px #d94b4022}
-.events-label{margin:23px 0 10px;font-weight:750}.presets{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.event-button{font-size:.84rem;text-align:left;min-height:44px}.event-button:hover,.tabs button:hover,.action:hover{border-color:#e66a60;color:#ffaaa3}
+.events-label{margin:23px 0 10px;font-weight:750}.presets{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.event-button{font-size:.84rem;text-align:left;min-height:44px}.event-button:hover,.tabs button:hover,.action:hover{border-color:#f5a04c;color:#ffc184}
 .actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.action{padding:11px 16px}.action.primary:hover{background:#f06b60;color:#100707}
-.result{margin-top:22px;padding:22px;border-radius:16px;background:#080808;border:1px solid #403331;text-align:center}.result-label{font-size:.76rem;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);font-weight:850}
-.number{font-size:clamp(3.5rem,13vw,7.2rem);font-weight:950;letter-spacing:-.08em;line-height:1.12;color:#e65a50;font-variant-numeric:tabular-nums;margin:6px 0}.unit{font-size:1.15rem;font-weight:800}.detail{color:#d0c5c2;margin-top:10px}.countdown{color:var(--muted);font-variant-numeric:tabular-nums;margin-top:13px}.bar{height:6px;background:#292323;border-radius:99px;overflow:hidden;margin-top:18px}.bar div{height:100%;width:0;background:var(--red)}
-.note{font-size:.8rem;color:var(--muted);margin:13px 2px 0}.saved{margin-top:24px}.saved-list{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.saved-event{background:#141111;border:1px solid var(--line);padding:12px;border-radius:11px;display:flex;justify-content:space-between;align-items:center;gap:8px}.saved-event small{display:block;color:var(--muted)}.saved-event button{border:1px solid #4a3b39;background:#211817;color:#eee;border-radius:8px;padding:6px 9px;cursor:pointer}
+.result{margin-top:22px;padding:22px;border-radius:16px;background:#0b0907;border:1px solid #4b3624;text-align:center}.result-label{font-size:.76rem;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);font-weight:850}
+.number{font-size:clamp(3.5rem,13vw,7.2rem);font-weight:950;letter-spacing:-.08em;line-height:1.12;color:#ff963e;font-variant-numeric:tabular-nums;margin:6px 0}.unit{font-size:1.15rem;font-weight:800}.detail{color:#d0c5c2;margin-top:10px}.countdown{color:var(--muted);font-variant-numeric:tabular-nums;margin-top:13px}.bar{height:6px;background:#30251a;border-radius:99px;overflow:hidden;margin-top:18px}.bar div{height:100%;width:0;background:var(--red)}
+.note{font-size:.8rem;color:var(--muted);margin:13px 2px 0}.saved{margin-top:24px}.saved-list{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.saved-event{background:#17120d;border:1px solid var(--line);padding:12px;border-radius:11px;display:flex;justify-content:space-between;align-items:center;gap:8px}.saved-event small{display:block;color:var(--muted)}.saved-event button{border:1px solid #4a3b39;background:#211817;color:#eee;border-radius:8px;padding:6px 9px;cursor:pointer}
 footer{text-align:center;color:#807573;font-size:.78rem;margin-top:26px}
 @media(max-width:680px){main{padding:24px 13px 42px}.grid{grid-template-columns:1fr}.presets{grid-template-columns:repeat(2,1fr)}.saved-list{grid-template-columns:1fr}.track{align-items:flex-start}}
 </style>
@@ -33,10 +30,11 @@ footer{text-align:center;color:#807573;font-size:.78rem;margin-top:26px}
 <section class="panel">
 <div class="track"><div class="album"><img src="https://coverartarchive.org/release/ef958d7e-3b5c-4288-bc4f-90d48bf8d4b9/front-500.jpg" alt="The Great Southern Trendkill album cover"><div><strong>Pantera — Floods</strong><br><small>From <em>The Great Southern Trendkill</em> · 1996<br>Default track length: 7:01</small></div></div><span class="pill">TRACK 9 · SIDE B</span></div>
 
-<div class="player-head"><h2>Listen to Floods</h2><div class="tabs"><button id="ytTab" class="active" type="button">YouTube</button><button id="spTab" type="button">Spotify</button></div></div>
-<div class="player-frame youtube" id="youtubePanel"><iframe title="Pantera - Floods official audio on YouTube" src="https://www.youtube-nocookie.com/embed/R5pr9lDaEyw?playlist=R5pr9lDaEyw&loop=1&rel=0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-<div class="player-frame spotify" id="spotifyPanel" hidden><iframe title="Pantera - Floods on Spotify" src="https://open.spotify.com/embed/track/1L2ZkXbRX00ZiaUDuMMgf7?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe></div>
-<p class="player-note" id="playerNote">YouTube player. Press play to start; looping is enabled for this track. If the embed is unavailable, <a class="external" href="https://www.youtube.com/watch?v=R5pr9lDaEyw" target="_blank" rel="noopener">open it on YouTube</a>.</p>
+<div class="loop-row">
+<div class="loop-copy"><strong>Floods — continuous loop</strong><small>Hidden YouTube audio · repeats until your event</small><div class="loop-status" id="loopStatus">Loop is off. Press start to begin listening.</div></div>
+<div class="loop-actions"><button class="action primary" id="loopStart" type="button">Start Floods loop</button><button class="action" id="loopStop" type="button" disabled>Stop</button><a class="action" href="https://open.spotify.com/track/1L2ZkXbRX00ZiaUDuMMgf7" target="_blank" rel="noopener">Spotify</a></div>
+</div>
+<iframe class="hidden-player" id="hiddenPlayer" title="Hidden looping Pantera Floods audio" allow="autoplay; encrypted-media" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 
 <div class="grid">
 <div class="field"><label for="eventName">Event name</label><input id="eventName" maxlength="70" value="Christmas" placeholder="Your next big moment"></div>
@@ -47,7 +45,7 @@ footer{text-align:center;color:#807573;font-size:.78rem;margin-top:26px}
 
 <div class="events-label">Popular dates & celebrations</div>
 <div class="presets" id="presets">
-<button class="event-button" data-event="newyear">🎆 New Year's Day</button>
+<button class="event-button" data-event="newyear">New Year's Day</button>
 <button class="event-button" data-event="nye">New Year's Eve</button>
 <button class="event-button" data-event="valentine">Valentine's Day</button>
 <button class="event-button" data-event="stpatrick">St. Patrick's Day</button>
@@ -68,7 +66,7 @@ footer{text-align:center;color:#807573;font-size:.78rem;margin-top:26px}
 </div>
 <div class="actions"><button class="action primary" id="calculate">Calculate my listens</button><button class="action" id="save">Save this event</button></div>
 <div class="result" aria-live="polite"><div class="result-label">HOW MANY FLOATS UNTIL YOUR EVENT?</div><div class="number" id="plays">—</div><div class="unit">full plays</div><div class="detail" id="detail">Choose an event to get started.</div><div class="countdown" id="countdown"></div><div class="bar"><div id="progress"></div></div></div>
-<p class="note">The counter only includes complete, uninterrupted plays that can finish before your event. The countdown refreshes every second. Playback is provided by the official YouTube and Spotify embeds; autoplay may be blocked by your browser.</p>
+<p class="note">The counter only includes complete plays that fit before your event. Start the hidden YouTube loop once; it will repeat automatically and stop when your event time arrives. Your browser may block background playback or stop it when the tab is closed.</p>
 </section>
 
 <section class="panel saved"><h2 class="section-title">Your saved events</h2><div class="saved-list" id="eventList"><p class="note">No saved events yet.</p></div></section>
@@ -105,8 +103,13 @@ function persist(){localStorage.setItem('floodsEvents',JSON.stringify(saved));re
 $('calculate').onclick=calculate;$('save').onclick=()=>{if(!target.value||!Number.isFinite(new Date(target.value).getTime())){$('detail').textContent='Choose a valid event date first.';return}saved.push({name:name.value.trim()||'Event',date:target.value});persist()};
 document.querySelectorAll('[data-event]').forEach(btn=>btn.addEventListener('click',()=>{const result=dateFor(btn.dataset.event);name.value=result.label;target.value=localValue(result.date);calculate()}));
 [target,name,duration,$('start')].forEach(el=>el.addEventListener('input',calculate));
-function player(which){const yt=which==='youtube';$('youtubePanel').hidden=!yt;$('spotifyPanel').hidden=yt;$('ytTab').classList.toggle('active',yt);$('spTab').classList.toggle('active',!yt);$('playerNote').innerHTML=yt?'YouTube player. Press play to start; looping is enabled for this track. If the embed is unavailable, <a class="external" href="https://www.youtube.com/watch?v=R5pr9lDaEyw" target="_blank" rel="noopener">open it on YouTube</a>.':'Spotify player. Press play to listen; availability and playback controls depend on your Spotify account. <a class="external" href="https://open.spotify.com/track/1L2ZkXbRX00ZiaUDuMMgf7" target="_blank" rel="noopener">Open in Spotify</a>.'}
-$('ytTab').onclick=()=>player('youtube');$('spTab').onclick=()=>player('spotify');
-target.value=localValue(nextDate(12,25));render();calculate();setInterval(calculate,1000);
+let loopRunning=false;
+function stopLoop(message='Loop stopped.'){const frame=$('hiddenPlayer');frame.src='about:blank';loopRunning=false;$('loopStatus').textContent=message;$('loopStart').disabled=false;$('loopStop').disabled=true}
+function startLoop(){const end=new Date(target.value);if(!target.value||!Number.isFinite(end.getTime())){$('loopStatus').textContent='Choose a valid event date before starting the loop.';return}if(end.getTime()<=Date.now()){$('loopStatus').textContent='This event has already happened. Choose a future date.';return}
+const id='R5pr9lDaEyw';$('hiddenPlayer').src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&controls=0&disablekb=1&fs=0&iv_load_policy=3&modestbranding=1&playsinline=1&rel=0&loop=1&playlist='+id;
+loopRunning=true;$('loopStatus').textContent='Floods is playing on repeat. It will stop automatically when your event arrives.';$('loopStart').disabled=true;$('loopStop').disabled=false}
+$('loopStart').onclick=startLoop;$('loopStop').onclick=()=>stopLoop();
+target.addEventListener('change',()=>{if(loopRunning&&new Date(target.value).getTime()<=Date.now())stopLoop('Your event has arrived. The loop has stopped.')});
+target.value=localValue(nextDate(12,25));render();calculate();setInterval(()=>{calculate();if(loopRunning&&target.value&&new Date(target.value).getTime()<=Date.now())stopLoop('Your event has arrived. The loop has stopped.')},1000);
 })();
 </script></body></html>
